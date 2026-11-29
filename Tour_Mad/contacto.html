@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacta con Tour Madrid para consultar nuestros tours y experiencias.">
+    <title>Contacto | Tour Madrid</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/tour-mad.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar navbar-expand-lg site-navbar" aria-label="Navegación principal">
+            <div class="container">
+                <a class="navbar-brand me-auto" href="Tour_mad.html#principal" aria-label="Tour Madrid, página principal">
+                    <img class="brand-logo" src="Imagenes/LogoTour.png" alt="Tour Madrid">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir o cerrar el menú de navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+                        <li class="nav-item">
+                            <a class="nav-link" href="Tour_mad.html#principal">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="acerca.html">Acerca de nosotros</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="contacto.html">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="page-section" id="contacto" aria-labelledby="contacto-title">
+            <div class="container">
+                <h1 id="contacto-title">Contacta con nosotros</h1>
+                <p class="contact-intro">¿Estás preparando una visita a Madrid? Cuéntanos qué tienes en mente y te ayudaremos a encontrar el recorrido que mejor se adapte a tu viaje.</p>
+                <div class="row g-4 align-items-stretch">
+                    <div class="col-lg-4">
+                        <aside class="contact-panel contact-aside">
+                            <h2 class="h4">Hablemos de tu próximo recorrido</h2>
+                            <p class="mt-3">Tanto si buscas un paseo privado como si quieres unirte a un grupo, nos encantará ayudarte a planificar una experiencia a tu medida.</p>
+                            <ul class="mt-4 mb-0">
+                                <li>Indícanos las fechas y el tamaño del grupo.</li>
+                                <li>Cuéntanos qué lugares o experiencias te interesan.</li>
+                                <li>Solicita información sobre visitas en distintos idiomas.</li>
+                            </ul>
+                        </aside>
+                    </div>
+                    <div class="col-lg-8">
+                        <div class="contact-panel">
+                            <h2 class="h4 mb-4">Envíanos tu consulta</h2>
+                            <form class="contact-form" id="contactForm" action="#" method="post">
+                                <div class="row g-3">
+                                    <div class="col-md-6">
+                                        <label class="form-label" for="contactName">Nombre</label>
+                                        <input class="form-control" type="text" id="contactName" name="name" autocomplete="name" maxlength="100" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label" for="contactEmail">Correo electrónico</label>
+                                        <input class="form-control" type="email" id="contactEmail" name="email" autocomplete="email" maxlength="254" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label" for="contactPhone">Teléfono <span class="text-secondary fw-normal">(opcional)</span></label>
+                                        <input class="form-control" type="tel" id="contactPhone" name="phone" autocomplete="tel" maxlength="30">
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label class="form-label" for="contactTopic">Motivo de la consulta</label>
+                                        <select class="form-select" id="contactTopic" name="topic" required>
+                                            <option value="" selected disabled>Selecciona una opción</option>
+                                            <option value="tour-privado">Tour privado</option>
+                                            <option value="tour-grupo">Tour en grupo</option>
+                                            <option value="idiomas">Tours e idiomas</option>
+                                            <option value="otro">Otra consulta</option>
+                                        </select>
+                                    </div>
+                                    <fieldset class="col-12">
+                                        <legend class="form-label">¿Qué tipo de tour te interesa?</legend>
+                                        <div class="d-flex flex-wrap gap-3">
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio" id="tourPrivate" name="tourType" value="privado" required>
+                                                <label class="form-check-label" for="tourPrivate">Tour privado</label>
+                                            </div>
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio" id="tourGroup" name="tourType" value="grupo">
+                                                <label class="form-check-label" for="tourGroup">Tour en grupo</label>
+                                            </div>
+                                            <div class="form-check">
+                                                <input class="form-check-input" type="radio" id="tourNotSure" name="tourType" value="sin-preferencia">
+                                                <label class="form-check-label" for="tourNotSure">Aún no lo sé</label>
+                                            </div>
+                                        </div>
+                                    </fieldset>
+                                    <div class="col-12">
+                                        <label class="form-label" for="contactMessage">Cuéntanos brevemente cómo podemos ayudarte</label>
+                                        <textarea class="form-control" id="contactMessage" name="message" rows="5" maxlength="1500" placeholder="Por ejemplo: fechas, número de personas, idioma o lugares que te gustaría visitar." required></textarea>
+                                        <div class="form-text">Máximo 1500 caracteres. No incluyas información personal sensible.</div>
+                                    </div>
+                                    <div class="col-12">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="contactConsent" name="termsAccepted" required>
+                                            <label class="form-check-label" for="contactConsent">Confirmo que he leído la información de privacidad y acepto las condiciones de uso.</label>
+                                        </div>
+                                    </div>
+                                    <div class="col-12 contact-legal">
+                                        <details id="condiciones-consulta">
+                                            <summary>Condiciones de uso</summary>
+                                            <p>Utiliza este formulario para realizar consultas relacionadas con nuestros tours y proporciona información veraz. El envío de una consulta no constituye una reserva ni confirma la contratación de un servicio; cualquier disponibilidad, precio y condición del tour deberá confirmarse expresamente. No envíes publicidad no solicitada ni información personal sensible.</p>
+                                        </details>
+                                        <details id="privacidad-consulta">
+                                            <summary>Información sobre privacidad y protección de datos</summary>
+                                            <p><strong>Responsable:</strong> Tour Madrid. Antes de publicar el sitio, completa esta información con la razón social o identidad legal del responsable, domicilio y un medio de contacto válido.</p>
+                                            <p><strong>Finalidad:</strong> gestionar y responder a tu consulta y, cuando corresponda, atender las actuaciones precontractuales que solicites. Los datos no se utilizarán para enviarte publicidad.</p>
+                                            <p><strong>Base jurídica:</strong> la atención de tu solicitud y las medidas precontractuales que pidas. La casilla confirma que has leído esta información y aceptas las condiciones; no es una autorización para comunicaciones comerciales.</p>
+                                            <p><strong>Conservación:</strong> durante el tiempo necesario para gestionar la consulta y, cuando corresponda, atender obligaciones legales. El responsable debe concretar y publicar los plazos aplicables a su actividad.</p>
+                                            <p><strong>Destinatarios y derechos:</strong> no se venderán tus datos. Si se usan proveedores técnicos, deben identificarse y configurarse conforme a la normativa aplicable. Puedes solicitar acceso, rectificación, supresión, oposición, limitación o portabilidad, y reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es/" target="_blank" rel="noopener noreferrer">AEPD</a>).</p>
+                                            <p>Esta información es una base orientativa para la página y debe completarse con los datos reales del responsable, sus proveedores y sus plazos de conservación antes de recoger datos de clientes.</p>
+                                        </details>
+                                    </div>
+                                    <div class="col-12">
+                                        <button class="btn btn-primary btn-lg" type="submit">Enviar consulta</button>
+                                        <p class="contact-status mt-3 mb-0" id="contactStatus" role="status" aria-live="polite"></p>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <h2>Tour Madrid</h2>
+                    <p class="mb-0">Tours privados y en grupo para descubrir la historia, los barrios y la gastronomía de Madrid, con opciones en varios idiomas.</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h3>Explora</h3>
+                    <ul class="footer-links">
+                        <li><a href="Tour_mad.html#principal">Inicio</a></li>
+                        <li><a href="acerca.html">Acerca de nosotros</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h3>Madrid</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://www.esmadrid.com/" target="_blank" rel="noopener noreferrer">Turismo oficial</a></li>
+                        <li><a href="https://www.patrimonionacional.es/visita/palacio-real-de-madrid" target="_blank" rel="noopener noreferrer">Palacio Real</a></li>
+                        <li><a href="https://mercadodesanmiguel.es/" target="_blank" rel="noopener noreferrer">Mercado de San Miguel</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="mb-0">&copy; 2026 Tour Madrid. Descubre la ciudad a tu manera.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="Js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.getElementById("contactForm").addEventListener("submit", function (event) {
+            event.preventDefault();
+            document.getElementById("contactStatus").textContent =
+                "El formulario aún no está conectado a un servicio de envío. No se han enviado ni guardado tus datos.";
+        });
+    </script>
+</body>
+</html>

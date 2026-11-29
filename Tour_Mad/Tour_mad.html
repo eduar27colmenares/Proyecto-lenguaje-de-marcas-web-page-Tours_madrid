@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Descubre Madrid con Tour Madrid.">
+    <title>Tour Madrid</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/tour-mad.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar navbar-expand-lg site-navbar" aria-label="Navegación principal">
+            <div class="container">
+                <a class="navbar-brand me-auto" href="Tour_mad.html#principal" aria-label="Tour Madrid, página principal">
+                    <img class="brand-logo" src="Imagenes/LogoTour.png" alt="Tour Madrid">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir o cerrar el menú de navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="Tour_mad.html#principal">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="acerca.html">Acerca de nosotros</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contacto.html">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="page-section" id="principal" aria-labelledby="principal-title">
+            <div class="container mb-4">
+                <h1 id="principal-title">Descubre Madrid</h1>
+                <p class="lead mb-3">Explora la capital con experiencias guiadas para descubrir su historia, sus barrios y sus sabores. Elige un tour privado o comparte el recorrido en grupo, con opciones en varios idiomas.</p>
+                <a class="btn btn-primary me-2" href="acerca.html">Conoce nuestros tours</a>
+                <a class="btn btn-outline-primary" href="contacto.html">Planifica tu visita</a>
+            </div>
+            <div id="tourCarousel" class="carousel slide tour-carousel" data-bs-ride="carousel" data-bs-interval="5000" data-bs-pause="hover" aria-label="Destinos y experiencias de Madrid">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#tourCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Mostrar Madrid"></button>
+                    <button type="button" data-bs-target="#tourCarousel" data-bs-slide-to="1" aria-label="Mostrar el Palacio Real"></button>
+                    <button type="button" data-bs-target="#tourCarousel" data-bs-slide-to="2" aria-label="Mostrar el Mercado de San Miguel"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="Imagenes/madrid-tour.jpg" class="d-block" alt="Vista panorámica de Madrid al atardecer">
+                        <div class="carousel-caption">
+                            <h2>Madrid te espera</h2>
+                            <p>Descubre las calles y los rincones de la capital.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="Imagenes/palacio-madrid.jpg" class="d-block" alt="Fachada del Palacio Real de Madrid">
+                        <div class="carousel-caption">
+                            <h2>Palacio Real y Catedral de la Almudena</h2>
+                            <p>Visita los salones del palacio y pasea por la Plaza de Oriente y los jardines de Sabatini.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="Imagenes/mercado-san-miguel.jpg" class="d-block" alt="Exterior del Mercado de San Miguel en Madrid">
+                        <div class="carousel-caption">
+                            <h2>Sabores madrileños en San Miguel</h2>
+                            <p>Prueba tapas, quesos, embutidos y dulces; la cocina madrileña destaca además por su cocido, callos y bocadillo de calamares.</p>
+                            <small class="photo-credit">
+                                Foto: <a href="https://commons.wikimedia.org/wiki/File:Mercado_de_San_Miguel_Madrid_2018.jpg" target="_blank" rel="noopener noreferrer">Steven Lek</a>,
+                                <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a>
+                            </small>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#tourCarousel" data-bs-slide="prev" aria-label="Imagen anterior">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#tourCarousel" data-bs-slide="next" aria-label="Imagen siguiente">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                </button>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <h2>Tour Madrid</h2>
+                    <p class="mb-0">Tours privados y en grupo para descubrir la historia, los barrios y la gastronomía de Madrid, con opciones en varios idiomas.</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h3>Explora</h3>
+                    <ul class="footer-links">
+                        <li><a href="Tour_mad.html#principal">Inicio</a></li>
+                        <li><a href="acerca.html">Acerca de nosotros</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h3>Madrid</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://www.esmadrid.com/" target="_blank" rel="noopener noreferrer">Turismo oficial</a></li>
+                        <li><a href="https://www.patrimonionacional.es/visita/palacio-real-de-madrid" target="_blank" rel="noopener noreferrer">Palacio Real</a></li>
+                        <li><a href="https://mercadodesanmiguel.es/" target="_blank" rel="noopener noreferrer">Mercado de San Miguel</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="mb-0">&copy; 2026 Tour Madrid. Descubre la ciudad a tu manera.</p>
+            </div>
+        </div>
+    </footer>
+    <script src="Js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
